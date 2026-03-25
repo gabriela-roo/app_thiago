@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "mtp-personal-thiago",
+    "slug": "mtp-personal-thiago",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+    },
+    "web": {
+    },
+    "scheme": "mtp-personal-thiago"
+  }
+}
